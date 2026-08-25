@@ -1,0 +1,29 @@
+# Build directories
+Build/
+builds/
+*.xcworkspace/
+*.xcodeproj/
+.vs/
+CMakeUserPresets.json
+
+# Compiler outputs
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+*.app
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies (if using)
+node_modules/
